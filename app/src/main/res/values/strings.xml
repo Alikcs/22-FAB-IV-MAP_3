@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ProfileSettings</string>
+    <!-- Текст варианта -->
+    <string name="variant_text">Вариант: 22 212 192 193 200 19 4112</string>
+    <!-- Заголовок экрана (Тип 2: Настройки профиля) -->
+    <string name="screen_title">Настройки профиля</string>
+
+    <!-- Подсказки для 3 полей (FIELDS = 3) -->
+    <string name="hint_name">Введите имя</string>
+    <string name="hint_email">Введите email</string>
+    <string name="hint_phone">Введите телефон</string>
+
+    <!-- Текст кнопки (должен включать LAST2 = 12) -->
+    <string name="button_text">Сохранить 12</string>
+
+    <!-- Сообщение после нажатия -->
+    <string name="success_message">Данные сохранены!</string>
+</resources>
